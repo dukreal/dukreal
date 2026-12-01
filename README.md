@@ -194,7 +194,7 @@ Want to collaborate, talk projects, or ask how I got into broadcasting? My inbox
 
 ### Thanks for stopping by!
 
-**Fun fact:** I like matchas!
+**Fun fact:** I like matcha!
 
 <sub>Built with curiosity, caffeine (I don' drink coffee alot), and a lot of scene transitions.</sub>
 
