@@ -44,6 +44,7 @@ Both are about the same thing: making complicated stuff run smoothly while peopl
 - **Building:** My school finals project this semester
 - **Learning:** Next.js, React Native, application architecture
 - **Producing:** Improving the UI/UX of my broadcast control panel
+- **Training:** My own YOLO model so my detector can read MLBB items live, on my own PC
 - **Ask me about:** Web dev, live production, breaking into IS
 
 <!-- ===================================================== -->
@@ -59,6 +60,7 @@ Most developers never have to ship something that goes live in front of an audie
 - Run live shows with **vMix** and **OBS Studio**: scenes, transitions, graphics, and replays.
 - Set up **overlays and scoreboards** so matches look clean and stay readable.
 - Help coordinate **tournament flow**: schedules, brackets, and keeping the crew in sync.
+- Build **my own tools for the show**: an overlay control panel, a detector that reads the live match off the screen, and an updater that keeps hero art current.
 
 **What it taught me about software:**
 
@@ -82,6 +84,8 @@ Most developers never have to ship something that goes live in front of an audie
 | **[Montra Mobile](https://github.com/dukreal/MobileMoneyTracker-MobDev)** | The mobile version of Montra, built as a cross-platform app. | `React Native` `TypeScript` `Supabase` |
 | **[La Consolacion](https://github.com/dukreal/La-Consolacion)** | Jewelry shop web application with a database-backed catalog. | `PHP` `SQL` |
 | **MLBB Tournament Overlay** *(private)* | Broadcast overlay and control panel for Mobile Legends tournaments, built for live production use. | `JavaScript` `HTML` `CSS` |
+| **Duk's MLBB Detector** *(private)* | Reads a spectated MLBB match off the screen, live: every player's items, hero, emblem, K/D/A, level and gold, plus each team's kill score. It feeds the data to the tournament overlay. Items are detected by a YOLO model I train on my own labelled frames. | `Python` `YOLO` `PyTorch` `OpenCV` `PyQt5` |
+| **Duk's Hero Assets Updater** *(private)* | Desktop app that checks the official MLBB site for new or changed hero icons, portraits and emblem talent icons, then downloads only what changed, so the overlay and detector always use current art. | `Python` `CustomTkinter` `Requests` |
 | **[Portfolio](#)** *(in progress)* | My personal site, a home for everything above. | `Next.js` `Tailwind` |
 
 > Check my pinned repositories for more. In-progress work counts too, and I'm always building something.
@@ -107,6 +111,16 @@ Most developers never have to ship something that goes live in front of an audie
   <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</p>
+
+### Computer Vision & Desktop Apps
+
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyQt5-41CD52?style=for-the-badge&logo=qt&logoColor=white" />
 </p>
 
 ### Exploring
@@ -114,7 +128,6 @@ Most developers never have to ship something that goes live in front of an audie
 <p>
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
   <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
 </p>
@@ -143,6 +156,7 @@ Most developers never have to ship something that goes live in front of an audie
 - **UI/UX Design:** clean, accessible, no-nonsense interfaces.
 - **Software Architecture:** how good apps are structured under the hood.
 - **Automation:** connecting tools so nobody repeats boring tasks.
+- **Computer Vision:** teaching models to read live game footage.
 - **Live Production:** broadcasts, overlays, and tournament operations.
 
 <!-- ===================================================== -->
