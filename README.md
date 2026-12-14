@@ -110,6 +110,16 @@ Most developers never have to ship something that goes live in front of an audie
   <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</p>
+
+### Computer Vision & Desktop Apps
+
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyQt5-41CD52?style=for-the-badge&logo=qt&logoColor=white" />
 </p>
 
 ### Exploring
@@ -117,7 +127,6 @@ Most developers never have to ship something that goes live in front of an audie
 <p>
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
   <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
 </p>
@@ -146,6 +155,7 @@ Most developers never have to ship something that goes live in front of an audie
 - **UI/UX Design:** clean, accessible, no-nonsense interfaces.
 - **Software Architecture:** how good apps are structured under the hood.
 - **Automation:** connecting tools so nobody repeats boring tasks.
+- **Computer Vision:** teaching models to read live game footage.
 - **Live Production:** broadcasts, overlays, and tournament operations.
 
 <!-- ===================================================== -->
