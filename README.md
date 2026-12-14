@@ -44,6 +44,7 @@ Both are about the same thing: making complicated stuff run smoothly while peopl
 - **Building:** My school finals project this semester
 - **Learning:** Next.js, React Native, application architecture
 - **Producing:** Improving the UI/UX of my broadcast control panel
+- **Training:** My own YOLO model so my detector can read MLBB items live, on my own PC
 - **Ask me about:** Web dev, live production, breaking into IS
 
 <!-- ===================================================== -->
