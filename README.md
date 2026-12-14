@@ -81,7 +81,7 @@ Most developers never have to ship something that goes live in front of an audie
 | Project | What it does | Stack |
 |---|---|---|
 | **[Montra Website](https://github.com/dukreal/Montra-Website)** · [Live](https://montra-sigma.vercel.app) | Personal money tracker with a landing page and a web app: Google or guest sign-in, transactions with optional location and photos, a calendar, search, and weekly to yearly analytics. Finished and live, with new features still on the way. | `React` `TypeScript` `Vite` `Tailwind` `Supabase` |
-| **[Montra Mobile](https://github.com/dukreal/MobileMoneyTracker-MobDev)** | The mobile version of Montra, built as a cross-platform app. | `React Native` `TypeScript` `Supabase` |
+| **[Montra Mobile](https://github.com/dukreal/MobileMoneyTracker-MobDev)** | The mobile version of Montra, built as a cross-platform app. In progress. | `React Native` `TypeScript` `Supabase` |
 | **[La Consolacion](https://github.com/dukreal/La-Consolacion)** | Jewelry shop web application with a database-backed catalog. | `PHP` `SQL` |
 | **MLBB Tournament Overlay** *(private)* | Broadcast overlay and control panel for Mobile Legends tournaments, built for live production use. | `JavaScript` `HTML` `CSS` |
 | **Duk's MLBB Detector** *(private)* | Reads a spectated MLBB match off the screen, live: every player's items, hero, emblem, K/D/A, level and gold, plus each team's kill score. It feeds the data to the tournament overlay. Items are detected by a YOLO model I train on my own labelled frames. | `Python` `YOLO` `PyTorch` `OpenCV` `PyQt5` |
