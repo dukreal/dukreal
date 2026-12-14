@@ -59,6 +59,7 @@ Most developers never have to ship something that goes live in front of an audie
 - Run live shows with **vMix** and **OBS Studio**: scenes, transitions, graphics, and replays.
 - Set up **overlays and scoreboards** so matches look clean and stay readable.
 - Help coordinate **tournament flow**: schedules, brackets, and keeping the crew in sync.
+- Build **my own tools for the show**: an overlay control panel, a detector that reads the live match off the screen, and an updater that keeps hero art current.
 
 **What it taught me about software:**
 
@@ -82,6 +83,8 @@ Most developers never have to ship something that goes live in front of an audie
 | **[Montra Mobile](https://github.com/dukreal/MobileMoneyTracker-MobDev)** | The mobile version of Montra, built as a cross-platform app. | `React Native` `TypeScript` `Supabase` |
 | **[La Consolacion](https://github.com/dukreal/La-Consolacion)** | Jewelry shop web application with a database-backed catalog. | `PHP` `SQL` |
 | **MLBB Tournament Overlay** *(private)* | Broadcast overlay and control panel for Mobile Legends tournaments, built for live production use. | `JavaScript` `HTML` `CSS` |
+| **Duk's MLBB Detector** *(private)* | Reads a spectated MLBB match off the screen, live: every player's items, hero, emblem, K/D/A, level and gold, plus each team's kill score. It feeds the data to the tournament overlay. Items are detected by a YOLO model I train on my own labelled frames. | `Python` `YOLO` `PyTorch` `OpenCV` `PyQt5` |
+| **Duk's Hero Assets Updater** *(private)* | Desktop app that checks the official MLBB site for new or changed hero icons, portraits and emblem talent icons, then downloads only what changed, so the overlay and detector always use current art. | `Python` `CustomTkinter` `Requests` |
 | **[Portfolio](#)** *(in progress)* | My personal site, a home for everything above. | `Next.js` `Tailwind` |
 
 > Check my pinned repositories for more. In-progress work counts too, and I'm always building something.
